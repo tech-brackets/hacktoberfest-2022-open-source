@@ -6,6 +6,8 @@ Exercises
 4. Allow the bird to move forward and back.
 """
 
+import utils.transport
+import utils.session
 from random import *
 from turtle import *
 
